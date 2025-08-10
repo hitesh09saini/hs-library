@@ -97,7 +97,7 @@ export default function App() {
 
 ## 📸 Example UI
 
-![SearchableDropdown Example](./assets/searchable-dropdown.png)
+![SearchableDropdown Example](https://raw.githubusercontent.com/hitesh09saini/hs-library/refs/heads/uat/assets/searchable-dropdown.png)
 
 ---
 
