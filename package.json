@@ -1,0 +1,54 @@
+{
+  "name": "hs-library",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.js"
+    },
+    "./dist/index.css": "./dist/index.css"
+  },
+  "scripts": {
+    "build": "babel src --out-dir dist --copy-files",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "react",
+    "next",
+    "dropdown",
+    "button",
+    "ui",
+    "input",
+    "card",
+    "modal",
+    "toast",
+    "component-library",
+    "optimistic-ui",
+    "frontend",
+    "ux",
+    "tailwind",
+    "magic",
+    "modern",
+    "reusable",
+    "react-components"
+  ],
+  "description": "Optimistic UI library for React and Next.js. Modern, reusable components: Inputs, Buttons, Cards, Dropdowns, Modals, Toasts — and more magical UI tools for frontend developers. author: Hitesh Saini",
+  "license": "ISC",
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.22.0",
+    "@babel/preset-env": "^7.22.0",
+    "@babel/preset-react": "^7.22.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  }
+}
