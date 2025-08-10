@@ -87,12 +87,16 @@ export default function App() {
 
 ## ✨ Features
 
-✅ **Live Search** — Filter options as you type  
-✅ **Async Ready** — Fetch options from APIs on the fly  
-✅ **Custom Rendering** — Add flags, icons, or badges to options  
-✅ **Form Binding** — Works seamlessly with controlled form states  
-✅ **Accessible** — Keyboard-friendly and ARIA-compliant  
-
+- 🔍 **Search-Optimized** — Handles large datasets and API-based search without lag.
+- 🎨 **Fully Customizable** — Override CSS, change dropdown item layouts, and style to match your app.
+- 🔗 **API Ready** — Plug in any `fetch` or Axios call to get options dynamically.
+- ⚡ **Lightweight & Performant** — Built for speed in modern React apps.
+- ♻ **Reusable Component** — One dropdown, endless use cases (countries, products, tags, etc.).
+- 🛠 **Problem-Solver** — Designed to handle common dropdown headaches like:
+  - Dynamic filtering
+  - Async loading states
+  - Custom option rendering
+  - Form integration
 ---
 
 ## 📸 Example UI
