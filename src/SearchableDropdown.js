@@ -11,8 +11,8 @@ const SearchableDropdown = React.memo(({
     setFormData = () => { },
     onSearch = null,
     disabled = false,
-    RenderComponent = ({ opt }) => <span>{opt?.label}</span>,
-    noResultsFound = <div className="hs_message">No results found</div>,
+    RenderComponent,
+    noResultsFound = "No results found",
     className = "",
     style = {}
 }) => {
@@ -24,6 +24,7 @@ const SearchableDropdown = React.memo(({
     const dropdownRef = useRef(null);
     const debounceTimeout = useRef(null);
 
+    const OptionRenderer = RenderComponent || (({ opt }) => <span>{opt?.label}</span>);
     const displayLabel = useMemo(() => selectedOption?.label || "", [selectedOption]);
 
     const handleOutsideClick = useCallback((e) => {
@@ -98,9 +99,11 @@ const SearchableDropdown = React.memo(({
 
     return (
         <div className={`hs_container ${className}`} style={style} ref={dropdownRef}>
-            <label htmlFor={id} className="hs_label">
-                {label} {required && <span className="hs_required">*</span>}
-            </label>
+            {label && (
+                <label htmlFor={id} className="hs_label">
+                    {label} {required && <span className="hs_required">*</span>}
+                </label>
+            )}
 
             <input
                 id={id}
@@ -154,11 +157,11 @@ const SearchableDropdown = React.memo(({
                                     }
                                 }}
                             >
-                                <RenderComponent opt={opt} />
+                                <OptionRenderer opt={opt} />
                             </div>
                         ))
                     ) : (
-                        noResultsFound
+                        <div className="hs_message">{noResultsFound}</div>
                     )}
                 </div>
             )}
