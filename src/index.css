@@ -547,3 +547,78 @@
     transform: scale(1);
   }
 }
+
+/* ===========================
+   Multi-Select Styles
+=========================== */
+
+/* Wrapper for selected chips */
+.hs_multiWrapper {
+  min-height: 42px;
+  width: 350px;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  padding: 0.35rem 0.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  cursor: pointer;
+  background-color: #fff;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hs_multiWrapper:hover {
+  border-color: #9ca3af;
+}
+
+.hs_multiWrapper:focus-within {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.25);
+}
+
+/* Chips */
+.hs_chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: #f3f4f6;
+  border-radius: 9999px;
+  padding: 0.25rem 0.6rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #374151;
+  border: 1px solid #e5e7eb;
+  white-space: nowrap;
+}
+
+.hs_chip:hover {
+  background: #e5e7eb;
+}
+
+.hs_chipRemove {
+  border: none;
+  background: transparent;
+  color: #6b7280;
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 1;
+  transition: color 0.2s ease;
+}
+
+.hs_chipRemove:hover {
+  color: #ef4444;
+}
+
+/* Placeholder text inside multi select */
+.hs_multiPlaceholder {
+  color: #9ca3af;
+  font-size: 0.9rem;
+}
+
+/* Checkbox inside options */
+.hs_optionCheckbox {
+  margin-right: 0.5rem;
+  pointer-events: none;
+  accent-color: #2563eb;
+}
